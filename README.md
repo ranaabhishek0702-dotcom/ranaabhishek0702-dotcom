@@ -1,33 +1,20 @@
-<div align="center">
-  
-# ⚡ Hello World, I'm Abhishek Rana
+<img src="assets/banner.svg" alt="Abhishek Rana, CS and AI student at Newton School of Technology" width="100%">
 
-### 🤖 CS & AI Student | 💻 Full-Stack Developer | 🧠 GenAI & Systems Explorer
+I'm a CS and AI student at Newton School of Technology. I build computer-vision and full-stack
+projects, and I care about the part where the whole thing actually runs end to end.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=64FFDA&center=true&vCenter=true&width=600&lines=Building+Intelligent+Agentic+Systems+%F0%9F%A4%96;Full+Stack+from+Frontend+to+DB+%F0%9F%9A%80;Architecting+Clean%2C+Scalable+Code+%E2%9A%99%EF%B8%8F;Turning+Coffee+into+Production+Systems+%E2%98%95)](https://git.io/typing-svg)
+Most of my time right now goes into reading number plates on Indian vehicles.
 
-</div>
+## Featured projects
 
----
+**[platesight-tracker](https://github.com/ranaabhishek0702-dotcom/platesight-tracker)** - video in, plate events out. A YOLOv8 detector runs on ONNX, plates are tracked across frames, and each sighting is read once and logged as one event with a confidence state, instead of one row per frame. [Live demo](https://platesight-tracker.onrender.com) (free instance, the first load can take up to a minute).
 
-## 👨‍💻 Inside the Source Code
+**[ThemeInspector](https://github.com/ranaabhishek0702-dotcom/ThemeInspector)** - paste a URL and get that site's design spec: colours, type scale, spacing and component styles, exportable as Markdown, JSON or CSS variables. [Live](https://theme-inspector.vercel.app).
 
-```typescript
-class SoftwareEngineer {
-  name     = "Abhishek Rana";
-  academy  = "Newton School of Technology";
-  focus    = ["Agentic AI", "System Design", "Scalable Full-Stack Applications"];
-  stack    = {
-    languages: ["TypeScript", "JavaScript", "Python", "Go", "C++"],
-    frontend:  ["React", "HTML5/CSS3"],
-    backend:   ["Node.js", "Express", "SQL", "MongoDB", "Prisma"]
-  };
-  
-  getFunFact() {
-    return "My code compiles perfectly on the first try... only at 4:00 AM.";
-  }
-  
-  getMission() {
-    return "Architecting intelligent, high-throughput systems that solve real-world complexities.";
-  }
-}
+**[MIPS-Assembler](https://github.com/ranaabhishek0702-dotcom/MIPS-Assembler)** - a MIPS assembly editor and simulator that runs entirely in the browser: Monaco editor, assembler, step execution and unit tests, no server.
+
+**[Parking_System_AD](https://github.com/ranaabhishek0702-dotcom/Parking_System_AD)** - ParkSense, a street-parking system for Indian cities: a citizen app for bay booking and payment, a municipal dashboard with live occupancy and dynamic pricing, and a telemetry simulator.
+
+## What I'm working on
+
+The plate project is the one I keep pushing. Next up: multi-frame voting per track, tiling so distant plates get read, and a queue so two uploads cannot fight over one CPU. The detector's training and evaluation work lives in an archived repo, [LicensePlateReader-LPR-](https://github.com/ranaabhishek0702-dotcom/LicensePlateReader-LPR-).
