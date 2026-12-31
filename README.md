@@ -47,6 +47,15 @@ your own Gemini API key.
 
 [Live](https://theme-inspector.vercel.app) · [Source](https://github.com/ranaabhishek0702-dotcom/ThemeInspector)
 
+<a href="https://parkingsystemad.vercel.app"><img src="assets/05-parksense.png" width="100%" alt="ParkSense municipal dashboard: occupancy, revenue, violations and a zone heatmap, in simulation mode"></a>
+
+**05 · ParkSense** — a street-parking system for Indian cities, built as a working local demo:
+simulated bay sensors feed occupancy into Firebase, a pricing engine moves the hourly tariff with
+demand, a citizen web app holds and pays for a bay, and a municipal dashboard shows occupancy,
+revenue and violations. The deployed page you can open is the dashboard running in simulation mode.
+
+[Live](https://parkingsystemad.vercel.app) · [Source](https://github.com/ranaabhishek0702-dotcom/Parking_System_AD)
+
 ## Reach me
 
-Open an issue on any of the repos above, or find me at [github.com/ranaabhishek0702-dotcom](https://github.com/ranaabhishek0702-dotcom).
+Open an issue on any of the repos above.
