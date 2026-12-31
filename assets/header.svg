@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Abhishek Rana, CS and AI student at Newton School of Technology">
+  <title>Abhishek Rana</title>
+  <rect width="1200" height="260" fill="#F6F0DF"/>
+
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="72" y="118" font-size="62" fill="#12332A" letter-spacing="-0.8">Abhishek Rana</text>
+    <text x="74" y="176" font-size="19" fill="#4A564D">CS and AI student at Newton School of Technology</text>
+  </g>
+  <rect x="72" y="138" width="72" height="2" fill="#C9862B"/>
+
+  <text x="74" y="212" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="3.4" fill="#7C8579">COMPUTER VISION · FULL-STACK · INDIA</text>
+
+  <!-- number plate -->
+  <g transform="translate(892,78)">
+    <rect x="0" y="0" width="236" height="104" rx="9" fill="#FBF7EA" stroke="#12332A" stroke-width="3"/>
+    <path d="M0 9 A9 9 0 0 1 9 0 H30 V104 H9 A9 9 0 0 1 0 95 Z" fill="#C9862B"/>
+    <text x="15" y="52" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" letter-spacing="1.1" fill="#FBF7EA" transform="rotate(-90 15 52)" text-anchor="middle">IND</text>
+    <text x="136" y="66" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="31" letter-spacing="7" fill="#12332A" text-anchor="middle">RANA 07</text>
+    <circle cx="118" cy="18" r="2.2" fill="#12332A" opacity="0.35"/>
+    <circle cx="118" cy="86" r="2.2" fill="#12332A" opacity="0.35"/>
+  </g>
+</svg>
