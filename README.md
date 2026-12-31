@@ -1,20 +1,52 @@
-<img src="assets/banner.svg" alt="Abhishek Rana, CS and AI student at Newton School of Technology" width="100%">
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Abhishek Rana, CS and AI student at Newton School of Technology">
+</p>
 
 I'm a CS and AI student at Newton School of Technology. I build computer-vision and full-stack
-projects, and I care about the part where the whole thing actually runs end to end.
+projects, and I care about the part where they actually run: a model that holds up on a plain CPU,
+a browser tool with no backend to fall over, a simulator that has to be right instruction by
+instruction.
 
-Most of my time right now goes into reading number plates on Indian vehicles.
+I like the unglamorous half. Getting inference fast enough to feel instant, stopping one bad frame
+from becoming one bad row, writing the error that names the line that broke.
 
-## Featured projects
+Right now most of that time goes into reading number plates on Indian roads.
 
-**[platesight-tracker](https://github.com/ranaabhishek0702-dotcom/platesight-tracker)** - video in, plate events out. A YOLOv8 detector runs on ONNX, plates are tracked across frames, and each sighting is read once and logged as one event with a confidence state, instead of one row per frame. [Live demo](https://platesight-tracker.onrender.com) (free instance, the first load can take up to a minute).
+## Selected work
 
-**[ThemeInspector](https://github.com/ranaabhishek0702-dotcom/ThemeInspector)** - paste a URL and get that site's design spec: colours, type scale, spacing and component styles, exportable as Markdown, JSON or CSS variables. [Live](https://theme-inspector.vercel.app).
+<a href="https://platesight-tracker.onrender.com"><img src="assets/01-platesight.png" width="100%" alt="PlateSight Tracker dashboard: an upload panel, the four pipeline steps, counters, and a table of tracked plate events"></a>
 
-**[MIPS-Assembler](https://github.com/ranaabhishek0702-dotcom/MIPS-Assembler)** - a MIPS assembly editor and simulator that runs entirely in the browser: Monaco editor, assembler, step execution and unit tests, no server.
+**01 · PlateSight Tracker** — video in, plate events out. A plate visible for 36 frames is one
+event, not 36: YOLOv8 on ONNX detects it, IoU matching keeps one track per plate, OCR reads it once
+on its best frame, and one SQLite row records the sighting. FastAPI and a server-rendered dashboard,
+no frontend build.
 
-**[Parking_System_AD](https://github.com/ranaabhishek0702-dotcom/Parking_System_AD)** - ParkSense, a street-parking system for Indian cities: a citizen app for bay booking and payment, a municipal dashboard with live occupancy and dynamic pricing, and a telemetry simulator.
+[Live demo](https://platesight-tracker.onrender.com) (free instance, the first load can take a minute) · [Source](https://github.com/ranaabhishek0702-dotcom/platesight-tracker)
 
-## What I'm working on
+<a href="https://airwrite-calculator.vercel.app"><img src="assets/02-airwrite.png" width="100%" alt="AirWrite: a hand-tracking calculator with the sum 7 + 8 worked out to 15"></a>
 
-The plate project is the one I keep pushing. Next up: multi-frame voting per track, tiling so distant plates get read, and a queue so two uploads cannot fight over one CPU. The detector's training and evaluation work lives in an archived repo, [LicensePlateReader-LPR-](https://github.com/ranaabhishek0702-dotcom/LicensePlateReader-LPR-).
+**02 · AirWrite** — a calculator you write in the air. The webcam tracks your hand, a small MNIST
+network reads the digits you draw, and the operators are read from the shape of the stroke. The
+arithmetic happens in the tab: no backend, and the video never leaves the page.
+
+[Live](https://airwrite-calculator.vercel.app) · [Source](https://github.com/ranaabhishek0702-dotcom/airwrite-calculator)
+
+<a href="https://mips-assembler.vercel.app"><img src="assets/03-mips.png" width="100%" alt="MIPS IDE: an assembly editor on the left, registers and program output on the right"></a>
+
+**03 · MIPS IDE** — an assembler and simulator that runs entirely in the browser. Assemble, run,
+step, set a breakpoint, and watch the registers and memory change. Errors name the line that broke.
+No server, no install.
+
+[Live](https://mips-assembler.vercel.app) · [Source](https://github.com/ranaabhishek0702-dotcom/MIPS-Assembler)
+
+<a href="https://theme-inspector.vercel.app"><img src="assets/04-themeinspector.png" width="100%" alt="ThemeInspector: enter a URL and get that site's design system back"></a>
+
+**04 · ThemeInspector** — a site's design system, extracted. Paste a URL or its HTML and get the
+colours, type scale, spacing and component styles back as Markdown, JSON or CSS variables. Needs
+your own Gemini API key.
+
+[Live](https://theme-inspector.vercel.app) · [Source](https://github.com/ranaabhishek0702-dotcom/ThemeInspector)
+
+## Reach me
+
+Open an issue on any of the repos above, or find me at [github.com/ranaabhishek0702-dotcom](https://github.com/ranaabhishek0702-dotcom).
