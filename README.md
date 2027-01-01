@@ -6,7 +6,22 @@ I'm a CS and AI student at Newton School of Technology. I build computer-vision 
 projects, and I care about the part where they actually run. Right now that is number-plate
 recognition for Indian roads.
 
-**Stack** — Python, TypeScript, JavaScript · React, Next.js · FastAPI, Node · ONNX Runtime, OpenCV
+## Stack
+
+**Languages**<br>
+<img src="https://img.shields.io/badge/Python-12332A?style=flat" alt="Python" height="20"> <img src="https://img.shields.io/badge/TypeScript-12332A?style=flat" alt="TypeScript" height="20"> <img src="https://img.shields.io/badge/JavaScript-12332A?style=flat" alt="JavaScript" height="20"> <img src="https://img.shields.io/badge/HTML-12332A?style=flat" alt="HTML" height="20"> <img src="https://img.shields.io/badge/CSS-12332A?style=flat" alt="CSS" height="20"> <img src="https://img.shields.io/badge/SQL-12332A?style=flat" alt="SQL" height="20"> <img src="https://img.shields.io/badge/C-12332A?style=flat" alt="C" height="20"> <img src="https://img.shields.io/badge/C%2B%2B-12332A?style=flat" alt="C++" height="20"> <img src="https://img.shields.io/badge/Go-12332A?style=flat" alt="Go" height="20">
+
+**AI and ML**<br>
+<img src="https://img.shields.io/badge/Machine_Learning-A86212?style=flat" alt="Machine Learning" height="20"> <img src="https://img.shields.io/badge/Generative_AI-A86212?style=flat" alt="Generative AI" height="20"> <img src="https://img.shields.io/badge/LLM-A86212?style=flat" alt="LLM" height="20"> <img src="https://img.shields.io/badge/RAG-A86212?style=flat" alt="RAG" height="20"> <img src="https://img.shields.io/badge/NLP-A86212?style=flat" alt="NLP" height="20"> <img src="https://img.shields.io/badge/NLTK-A86212?style=flat" alt="NLTK" height="20"> <img src="https://img.shields.io/badge/Hugging_Face-A86212?style=flat" alt="Hugging Face" height="20"> <img src="https://img.shields.io/badge/LangChain-A86212?style=flat" alt="LangChain" height="20">
+
+**Backend and data**<br>
+<img src="https://img.shields.io/badge/Node.js-2F6B52?style=flat" alt="Node.js" height="20"> <img src="https://img.shields.io/badge/Express.js-2F6B52?style=flat" alt="Express.js" height="20"> <img src="https://img.shields.io/badge/API-2F6B52?style=flat" alt="API" height="20"> <img src="https://img.shields.io/badge/API_Testing-2F6B52?style=flat" alt="API Testing" height="20"> <img src="https://img.shields.io/badge/MongoDB-2F6B52?style=flat" alt="MongoDB" height="20"> <img src="https://img.shields.io/badge/MySQL-2F6B52?style=flat" alt="MySQL" height="20"> <img src="https://img.shields.io/badge/Prisma_ORM-2F6B52?style=flat" alt="Prisma ORM" height="20">
+
+**Frontend and tooling**<br>
+<img src="https://img.shields.io/badge/React-4A564D?style=flat" alt="React" height="20"> <img src="https://img.shields.io/badge/React_Native-4A564D?style=flat" alt="React Native" height="20"> <img src="https://img.shields.io/badge/Tailwind_CSS-4A564D?style=flat" alt="Tailwind CSS" height="20"> <img src="https://img.shields.io/badge/NumPy-4A564D?style=flat" alt="NumPy" height="20"> <img src="https://img.shields.io/badge/Pandas-4A564D?style=flat" alt="Pandas" height="20"> <img src="https://img.shields.io/badge/Matplotlib-4A564D?style=flat" alt="Matplotlib" height="20"> <img src="https://img.shields.io/badge/Seaborn-4A564D?style=flat" alt="Seaborn" height="20"> <img src="https://img.shields.io/badge/SciPy-4A564D?style=flat" alt="SciPy" height="20"> <img src="https://img.shields.io/badge/Red_Hat_Linux_7.5-4A564D?style=flat" alt="Red Hat Linux 7.5" height="20">
+
+Also comfortable with the parts that are not code: written and verbal communication, time
+management, and Agile and Scrum ways of working.
 
 ## Selected work
 
