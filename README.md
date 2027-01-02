@@ -6,6 +6,13 @@ I'm a CS and AI student at Newton School of Technology. I build computer-vision 
 projects, and I care about the part where they actually run. Right now that is number-plate
 recognition for Indian roads.
 
+<p align="center">
+  <a href="https://github.com/ranaabhishek0702-dotcom/ranaabhishek0702-dotcom/blob/main/resume/Abhishek_Rana_Resume.pdf"><img src="https://img.shields.io/badge/RESUME-Read_the_PDF-12332A?style=for-the-badge&labelColor=12332A" alt="Resume (PDF)"></a>
+  <a href="https://www.linkedin.com/in/abhishek-rana-13449a373/"><img src="https://img.shields.io/badge/LinkedIn-Connect-C9862B?style=for-the-badge&labelColor=C9862B" alt="LinkedIn"></a>
+  <a href="https://leetcode.com/u/A_Mark/"><img src="https://img.shields.io/badge/LeetCode-Profile-4A564D?style=for-the-badge&labelColor=4A564D" alt="LeetCode"></a>
+  <a href="https://www.geeksforgeeks.org/profile/surajsalfun4"><img src="https://img.shields.io/badge/GeeksforGeeks-Profile-4A564D?style=for-the-badge&labelColor=4A564D" alt="GeeksforGeeks"></a>
+</p>
+
 ## Stack
 
 **Languages**<br>
